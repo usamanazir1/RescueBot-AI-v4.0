@@ -7,6 +7,17 @@
 **Fall 2026 Semester Project** · BS Artificial Intelligence  
 **Instructor** — Dr Muzammil Ur Rehman  
 **Section** — 7th-1M
+## Group Members
+
+**Section** — 7th-1M
+
+| Roll number | Name |
+| --- | --- |
+| F23BARIN1M01233 | Usama Nazir |
+| F23BARIN1M01043 | Sameer Ahmed |
+| F23BARIN1M01018 | Zainab Syed |
+| F23BARIN1M01047 | M. Umair |
+| F23BARIN1M01036 | Hassan Ali |
 
 One or two robots search a partially mapped disaster site. A virtual camera supplies scene images to YOLOX-Tiny. A person detection adds a destination to the robot's shared map. The same model powers two independent tools for analyzing local photos and tracking people in recorded video. All three modes work without physical robotics hardware or a webcam.
 
@@ -38,17 +49,7 @@ One or two robots search a partially mapped disaster site. A virtual camera supp
 - **Standalone video tracking** with short-term ID assignment, peak and estimated headcount, annotated MP4 export and per-frame CSV.
 - **Mission history** in SQLite, live dashboard, thermal overlay, offline speech announcements and a reproducible test suite.
 
-## Group Members
 
-**Section** — 7th-1M
-
-| Roll number | Name |
-| --- | --- |
-| F23BARIN1M01233 | Usama Nazir |
-| F23BARIN1M01043 | Sameer Ahmed |
-| F23BARIN1M01018 | Zainab Syed |
-| F23BARIN1M01047 | M. Umair |
-| F23BARIN1M01036 | Hassan Ali |
 
 ## Start on Windows 11 with VS Code
 
