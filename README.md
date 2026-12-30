@@ -6,8 +6,9 @@
 
 **Fall 2026 Semester Project** · BS Artificial Intelligence  
 **Instructor** — Dr Muzammil Ur Rehman  
-**Section** — 7th-1M
 **Subject** — Robotics
+**Section** — 7th-1M
+
 ## Group Members
 
 **Section** — 7th-1M
