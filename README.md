@@ -5,7 +5,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-blue) ![Windows 11](https://img.shields.io/badge/Platform-Windows%2011-0078D6) ![MIT License](https://img.shields.io/badge/License-MIT-green) ![Academic Project](https://img.shields.io/badge/Type-Academic%20Project-lightgrey)
 
 **Fall 2026 Semester Project** · BS Artificial Intelligence  
-**Instructor** — Muzammil Ur Rehman  
+**Instructor** — Dr Muzammil Ur Rehman  
 **Section** — 7th-1M
 
 One or two robots search a partially mapped disaster site. A virtual camera supplies scene images to YOLOX-Tiny. A person detection adds a destination to the robot's shared map. The same model powers two independent tools for analyzing local photos and tracking people in recorded video. All three modes work without physical robotics hardware or a webcam.
@@ -44,8 +44,8 @@ One or two robots search a partially mapped disaster site. A virtual camera supp
 
 | Roll number | Name |
 | --- | --- |
-| F23BARIN1M01043 | Sameer Ahmed |
 | F23BARIN1M01233 | Usama Nazir |
+| F23BARIN1M01043 | Sameer Ahmed |
 | F23BARIN1M01018 | Zainab Syed |
 | F23BARIN1M01047 | M. Umair |
 | F23BARIN1M01036 | Hassan Ali |
